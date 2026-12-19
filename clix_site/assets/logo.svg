@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 60" width="320" height="60" fill="none" aria-label="CLIX WITH FRAMES - THE OG CLICKERS">
+  <!-- Brand Emblem Frame Mark -->
+  <g class="logo-emblem" transform="translate(4, 4)">
+    <!-- Outer Cinematic Viewfinder Frame -->
+    <rect x="0.5" y="0.5" width="51" height="51" rx="8" fill="#151515" stroke="#C9A45C" stroke-width="1.5"/>
+    <!-- Viewfinder Corner Accents -->
+    <path d="M 6 12 L 6 6 L 12 6" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 46 12 L 46 6 L 40 6" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 6 40 L 6 46 L 12 46" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 46 40 L 46 46 L 40 46" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- CWF Monogram -->
+    <text x="10" y="34" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="20" fill="#C9A45C" letter-spacing="-0.5">C</text>
+    <text x="23" y="34" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="900" font-size="20" fill="#FFFFFF" letter-spacing="-0.5">W</text>
+    <text x="39" y="34" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="16" fill="#C9A45C" letter-spacing="-0.5">F</text>
+    
+    <!-- Subtle Center Crosshair Dot -->
+    <circle cx="26" cy="12" r="1" fill="#C9A45C"/>
+  </g>
+  
+  <!-- Brand Typography -->
+  <g transform="translate(68, 8)">
+    <!-- Primary Brand Title -->
+    <text x="0" y="23" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="15" fill="#FFFFFF" letter-spacing="2">CLIX WITH FRAMES</text>
+    <!-- Tagline -->
+    <text x="1" y="40" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="9" fill="#C9A45C" letter-spacing="3.8">THE OG CLICKERS</text>
+  </g>
+</svg>

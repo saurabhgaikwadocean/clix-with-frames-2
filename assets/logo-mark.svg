@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" aria-label="CWF Emblem">
+  <!-- Outer Cinematic Viewfinder Frame with Charcoal Fill -->
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#151515" stroke="#C9A45C" stroke-width="2"/>
+  <!-- Viewfinder Corner Accents -->
+  <path d="M 8 16 L 8 8 L 16 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 56 16 L 56 8 L 48 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 8 48 L 8 56 L 16 56" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 56 48 L 56 56 L 48 56" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- CWF Monogram -->
+  <text x="12" y="41" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="24" fill="#C9A45C" letter-spacing="-0.5">C</text>
+  <text x="27" y="41" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="900" font-size="24" fill="#FFFFFF" letter-spacing="-0.5">W</text>
+  <text x="46" y="41" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="19" fill="#C9A45C" letter-spacing="-0.5">F</text>
+  
+  <!-- Center Focus Indicator -->
+  <circle cx="32" cy="14" r="1.5" fill="#C9A45C"/>
+</svg>
